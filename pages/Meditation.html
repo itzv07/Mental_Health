@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meditation — SereneMind</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%2396B089'%3E%3Ccircle cx='12' cy='12' r='8'/%3E%3C/svg%3E">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            'obsidian': '#131313', 'obsidian-low': '#1C1B1B', 'obsidian-mid': '#201F1F', 'obsidian-high': '#2A2A2A', 'obsidian-inset': '#0E0E0E', 'obsidian-rule': '#2A2A2A',
+            'ivory': '#FAF8F5', 'ivory-low': '#F5F2EB', 'ivory-high': '#E9E4D9', 'ivory-rule': '#DFD9CD',
+            'ink-dark': '#111111', 'ink-dark-muted': '#4A4A46', 'ink-light': '#E5E2E1', 'ink-light-muted': '#B5B4AE',
+            'sage-telemetry': '#96B089', 'sage-ink': '#162112', 'sand-accent': '#D6C29F'
+          },
+          fontFamily: { 'serif': ['"Bodoni Moda"', 'Georgia', 'serif'], 'sans': ['"Plus Jakarta Sans"', 'sans-serif'], 'mono': ['"Space Mono"', 'monospace'] },
+          fontSize: {
+            'display-hero': ['64px', { lineHeight: '62px', letterSpacing: '-0.03em', fontWeight: '400' }],
+            'display-hero-mobile': ['38px', { lineHeight: '40px', letterSpacing: '-0.02em', fontWeight: '400' }],
+            'headline-lg': ['44px', { lineHeight: '46px', letterSpacing: '-0.02em', fontWeight: '400' }],
+            'headline-md': ['30px', { lineHeight: '34px', letterSpacing: '-0.01em', fontWeight: '400' }],
+            'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0em', fontWeight: '500' }],
+            'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0em', fontWeight: '500' }],
+            'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '-0.01em', fontWeight: '400' }],
+            'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0em', fontWeight: '400' }],
+            'label-telemetry': ['11px', { lineHeight: '16px', letterSpacing: '0.14em', fontWeight: '700' }],
+            'label-code': ['12px', { lineHeight: '18px', letterSpacing: '0.04em', fontWeight: '400' }]
+          },
+          borderRadius: { 'none': '0px', 'full': '9999px' },
+          spacing: { 'gutter-xs': '4px', 'gutter-sm': '8px', 'gutter-md': '16px', 'gutter-lg': '24px', 'gutter-xl': '32px', 'section': '48px' }
+        }
+      }
+    };
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,700;1,6..96,400;1,6..96,500&family=Plus+Jakarta+Sans:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; } }
+  </style>
+</head>
+<body data-category="meditation" data-base-path="../" class="bg-ivory dark:bg-obsidian text-ink-dark dark:text-ink-light font-sans antialiased pb-32 selection:bg-sage-telemetry selection:text-sage-ink">
+  <div class="min-h-screen flex flex-col lg:flex-row">
+    <aside class="hidden lg:flex lg:flex-col lg:w-[272px] lg:shrink-0 min-h-screen bg-ivory-low dark:bg-obsidian-low border-r border-ivory-rule dark:border-obsidian-rule p-gutter-lg justify-between sticky top-0 self-start">
+      <div class="flex flex-col gap-gutter-xl">
+        <a href="../index.html" class="flex flex-col gap-gutter-xs pb-gutter-md border-b border-ivory-rule dark:border-obsidian-rule">
+          <div class="flex items-center justify-between"><span class="font-mono text-label-telemetry uppercase text-ink-dark-muted dark:text-ink-light-muted">SERENEMIND // 01</span><span class="w-1.5 h-1.5 rounded-full bg-sage-telemetry" aria-hidden="true"></span></div>
+          <span class="font-serif text-headline-md text-ink-dark dark:text-ink-light tracking-tight">Serene<em class="italic font-normal">Mind</em></span>
+          <span class="font-mono text-label-code text-ink-dark-muted dark:text-ink-light-muted">AUDIO THERAPY ATELIER</span>
+        </a>
+        <nav aria-label="Sanctuary Categories" class="flex flex-col gap-gutter-xs">
+          <span class="font-mono text-label-telemetry uppercase text-ink-dark-muted dark:text-ink-light-muted pb-gutter-xs">00 // INDEX</span>
+          <a href="../index.html" class="flex items-center justify-between w-full min-h-[44px] px-gutter-md py-gutter-sm border border-transparent hover:border-ivory-rule dark:hover:border-obsidian-rule text-ink-dark dark:text-ink-light font-mono text-label-code uppercase"><span>ALL SESSIONS</span><span>30</span></a>
+          <span class="font-mono text-label-telemetry uppercase text-ink-dark-muted dark:text-ink-light-muted pt-gutter-md pb-gutter-xs">01 // ARCHIVES</span>
+          <a href="breathing.html" class="flex items-center justify-between w-full min-h-[44px] px-gutter-md py-gutter-sm border border-transparent hover:border-ivory-rule dark:hover:border-obsidian-rule text-ink-dark dark:text-ink-light font-mono text-label-code uppercase transition-colors" ><span>01 // BREATHING</span><span class="tabular-nums">05</span></a><a href="Daily_Calm.html" class="flex items-center justify-between w-full min-h-[44px] px-gutter-md py-gutter-sm border border-transparent hover:border-ivory-rule dark:hover:border-obsidian-rule text-ink-dark dark:text-ink-light font-mono text-label-code uppercase transition-colors" ><span>02 // DAILY CALM</span><span class="tabular-nums">05</span></a><a href="Meditation.html" class="flex items-center justify-between w-full min-h-[44px] px-gutter-md py-gutter-sm border border-ink-dark dark:border-ink-light bg-ink-dark dark:bg-ivory text-ivory dark:text-ink-dark font-mono text-label-code uppercase transition-colors" aria-current="page"><span>03 // MEDITATION</span><span class="tabular-nums">05</span></a><a href="BetterSleep.html" class="flex items-center justify-between w-full min-h-[44px] px-gutter-md py-gutter-sm border border-transparent hover:border-ivory-rule dark:hover:border-obsidian-rule text-ink-dark dark:text-ink-light font-mono text-label-code uppercase transition-colors" ><span>04 // BETTER SLEEP</span><span class="tabular-nums">05</span></a><a href="Focus.html" class="flex items-center justify-between w-full min-h-[44px] px-gutter-md py-gutter-sm border border-transparent hover:border-ivory-rule dark:hover:border-obsidian-rule text-ink-dark dark:text-ink-light font-mono text-label-code uppercase transition-colors" ><span>05 // FOCUS</span><span class="tabular-nums">05</span></a><a href="Relaxation.html" class="flex items-center justify-between w-full min-h-[44px] px-gutter-md py-gutter-sm border border-transparent hover:border-ivory-rule dark:hover:border-obsidian-rule text-ink-dark dark:text-ink-light font-mono text-label-code uppercase transition-colors" ><span>06 // RELAXATION</span><span class="tabular-nums">05</span></a>
+        </nav>
+      </div>
+    </aside>
+
+    <div class="flex-1 flex flex-col min-w-0">
+      <header class="sticky top-0 z-20 bg-ivory/95 dark:bg-obsidian/95 border-b border-ivory-rule dark:border-obsidian-rule px-gutter-md lg:px-gutter-xl py-gutter-md">
+        <div class="max-w-6xl mx-auto flex flex-wrap items-center justify-between gap-gutter-md">
+          <a href="../index.html" class="flex lg:hidden items-center gap-gutter-sm"><span class="font-serif text-headline-sm text-ink-dark dark:text-ink-light">Serene<em class="italic font-normal">Mind</em></span></a>
+          <form id="search-form" role="search" class="flex items-center flex-1 min-w-[200px] max-w-md min-h-[44px] bg-ivory-low dark:bg-obsidian-inset border border-ivory-rule dark:border-obsidian-rule px-gutter-md">
+            <span class="font-mono text-label-code text-ink-dark-muted dark:text-ink-light-muted mr-gutter-sm" aria-hidden="true">//</span>
+            <input id="search-input" type="search" aria-label="Search tracks" placeholder="SEARCH MEDITATION..." class="w-full bg-transparent border-none focus:ring-0 font-mono text-label-code text-ink-dark dark:text-ink-light py-gutter-sm px-0 uppercase">
+          </form>
+          <div class="flex flex-wrap items-center gap-gutter-sm">
+            <div class="relative shrink-0">
+              <button id="sleep-timer-btn" type="button" aria-haspopup="true" aria-expanded="false" class="inline-flex items-center gap-gutter-sm min-h-[44px] px-gutter-md py-gutter-xs border border-ivory-rule dark:border-obsidian-rule bg-ivory-low dark:bg-obsidian-low font-mono text-label-telemetry uppercase">
+                <span class="w-1.5 h-1.5 rounded-full bg-sand-accent" aria-hidden="true"></span>
+                <span id="sleep-timer-label" class="tabular-nums whitespace-nowrap">TIMER // OFF</span>
+              </button>
+              <div id="sleep-timer-menu" class="hidden absolute right-0 mt-gutter-xs w-52 bg-ivory dark:bg-obsidian-low border border-ivory-rule dark:border-obsidian-rule p-gutter-sm z-40">
+                <div class="grid grid-cols-2 gap-gutter-xs">
+                  <button type="button" data-timer-min="0" class="timer-opt min-h-[40px] border border-ivory-rule dark:border-obsidian-rule font-mono text-label-code uppercase">OFF</button>
+                  <button type="button" data-timer-min="5" class="timer-opt min-h-[40px] border border-ivory-rule dark:border-obsidian-rule font-mono text-label-code uppercase">05M</button>
+                  <button type="button" data-timer-min="10" class="timer-opt min-h-[40px] border border-ivory-rule dark:border-obsidian-rule font-mono text-label-code uppercase">10M</button>
+                  <button type="button" data-timer-min="15" class="timer-opt min-h-[40px] border border-ivory-rule dark:border-obsidian-rule font-mono text-label-code uppercase">15M</button>
+                  <button type="button" data-timer-min="30" class="col-span-2 min-h-[40px] border border-ivory-rule dark:border-obsidian-rule font-mono text-label-code uppercase">30M</button>
+                </div>
+              </div>
+            </div>
+            <button id="theme-toggle-btn" type="button" aria-label="Switch theme" class="inline-flex items-center justify-center w-[44px] h-[44px] border border-ivory-rule dark:border-obsidian-rule bg-ivory-low dark:bg-obsidian-low"><span id="theme-icon" class="material-symbols-outlined text-[20px]">light_mode</span></button>
+            <button id="open-scanner-header-btn" type="button" class="inline-flex items-center justify-center gap-gutter-sm min-h-[44px] px-gutter-lg py-gutter-sm border border-ink-dark dark:border-ink-light bg-ink-dark dark:bg-transparent text-ivory dark:text-ink-light font-mono text-label-telemetry uppercase shrink-0"><span>MOOD SCAN</span><span aria-hidden="true">-&gt;</span></button>
+          </div>
+        </div>
+      </header>
+
+      <main class="max-w-6xl w-full mx-auto px-gutter-md lg:px-gutter-xl pt-gutter-xl flex flex-col gap-section">
+        <section class="border-b border-ivory-rule dark:border-obsidian-rule pb-gutter-xl flex flex-col gap-gutter-md">
+          <span class="font-mono text-label-telemetry uppercase text-ink-dark-muted dark:text-ink-light-muted">03 // STILLNESS & PRESENCE</span>
+          <h1 class="font-serif text-display-hero-mobile lg:text-display-hero text-ink-dark dark:text-ink-light uppercase">QUIET <em class="italic font-normal">MEDITATION</em></h1>
+          <p class="font-sans text-body-lg text-ink-dark-muted dark:text-ink-light-muted max-w-2xl">Mindful resonance and tranquil tones to anchor your awareness in the present moment.</p>
+        </section>
+        
+        <section aria-label="Meditation Soundscapes" class="flex flex-col gap-gutter-lg">
+          <div class="flex items-center gap-gutter-sm overflow-x-auto pb-gutter-xs lg:hidden"><a href="../index.html" class="shrink-0 min-h-[44px] inline-flex items-center px-gutter-md border border-ivory-rule dark:border-obsidian-rule text-ink-dark dark:text-ink-light font-mono text-label-code uppercase">ALL</a><a href="breathing.html" class="shrink-0 min-h-[44px] inline-flex items-center px-gutter-md border border-ivory-rule dark:border-obsidian-rule text-ink-dark dark:text-ink-light font-mono text-label-code uppercase" >BREATHING</a><a href="Daily_Calm.html" class="shrink-0 min-h-[44px] inline-flex items-center px-gutter-md border border-ivory-rule dark:border-obsidian-rule text-ink-dark dark:text-ink-light font-mono text-label-code uppercase" >DAILY CALM</a><a href="Meditation.html" class="shrink-0 min-h-[44px] inline-flex items-center px-gutter-md border bg-ink-dark dark:bg-ivory text-ivory dark:text-ink-dark border-ink-dark dark:border-ink-light font-mono text-label-code uppercase" aria-current="page">MEDITATION</a><a href="BetterSleep.html" class="shrink-0 min-h-[44px] inline-flex items-center px-gutter-md border border-ivory-rule dark:border-obsidian-rule text-ink-dark dark:text-ink-light font-mono text-label-code uppercase" >BETTER SLEEP</a><a href="Focus.html" class="shrink-0 min-h-[44px] inline-flex items-center px-gutter-md border border-ivory-rule dark:border-obsidian-rule text-ink-dark dark:text-ink-light font-mono text-label-code uppercase" >FOCUS</a><a href="Relaxation.html" class="shrink-0 min-h-[44px] inline-flex items-center px-gutter-md border border-ivory-rule dark:border-obsidian-rule text-ink-dark dark:text-ink-light font-mono text-label-code uppercase" >RELAXATION</a></div>
+          <div class="flex items-baseline gap-gutter-md">
+            <h2 id="library-heading" class="font-serif text-headline-lg text-ink-dark dark:text-ink-light uppercase">MEDITATION</h2>
+            <span id="library-count" class="font-mono text-label-code text-ink-dark-muted dark:text-ink-light-muted tabular-nums">5 / 5</span>
+          </div>
+          <div id="tracks-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch"></div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <footer aria-label="Audio Player" class="fixed bottom-0 left-0 right-0 z-30 bg-ivory/95 dark:bg-obsidian-low/95 border-t border-ivory-rule dark:border-obsidian-rule px-gutter-md lg:px-gutter-xl py-gutter-sm">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-md w-full md:w-72 min-w-0">
+        <img id="player-cover" src="../assets/images/peaceofmind.jpg" alt="Peace Of Mind artwork" class="w-12 h-12 object-cover shrink-0 border border-ivory-rule dark:border-obsidian-rule">
+        <div class="flex flex-col min-w-0">
+          <span id="player-title" class="font-serif text-title-md text-ink-dark dark:text-ink-light truncate">Peace Of Mind</span>
+          <span id="player-category" class="font-mono text-label-telemetry uppercase text-ink-dark-muted dark:text-ink-light-muted truncate">MEDITATION</span>
+        </div>
+      </div>
+      <div class="flex flex-col items-center gap-gutter-xs flex-1 w-full max-w-xl">
+        <div class="flex items-center gap-gutter-sm">
+          <button id="prev-btn" type="button" aria-label="Previous track" class="inline-flex items-center justify-center w-[44px] h-[44px]"><span class="material-symbols-outlined text-[20px]">skip_previous</span></button>
+          <button id="play-pause-btn" type="button" aria-label="Play or pause" class="inline-flex items-center justify-center w-[44px] h-[44px] bg-ink-dark dark:bg-ivory text-ivory dark:text-ink-dark"><span id="play-pause-icon" class="material-symbols-outlined text-[22px]">play_arrow</span></button>
+          <button id="next-btn" type="button" aria-label="Next track" class="inline-flex items-center justify-center w-[44px] h-[44px]"><span class="material-symbols-outlined text-[20px]">skip_next</span></button>
+          <button id="loop-btn" type="button" aria-label="Toggle loop" aria-pressed="true" class="inline-flex items-center justify-center w-[44px] h-[44px] text-sage-telemetry"><span class="material-symbols-outlined text-[18px]">repeat</span></button>
+        </div>
+        <div class="flex items-center gap-gutter-sm w-full">
+          <span id="player-elapsed" class="font-mono text-label-code text-ink-dark-muted dark:text-ink-light-muted tabular-nums w-12 text-right">00:00</span>
+          <input id="seek-slider" type="range" min="0" max="100" value="0" aria-label="Seek track position" class="w-full h-1 bg-ivory-rule dark:bg-obsidian-high accent-sage-telemetry cursor-pointer">
+          <span id="player-duration" class="font-mono text-label-code text-ink-dark-muted dark:text-ink-light-muted tabular-nums w-12">02:15</span>
+        </div>
+      </div>
+      <div class="hidden md:flex items-center gap-gutter-sm w-48 justify-end">
+        <span class="font-mono text-label-telemetry text-ink-dark-muted dark:text-ink-light-muted">VOL</span>
+        <input id="volume-slider" type="range" min="0" max="100" value="72" aria-label="Audio volume" class="w-24 h-1 bg-ivory-rule dark:bg-obsidian-high accent-sage-telemetry cursor-pointer">
+        <span id="volume-label" class="font-mono text-label-code text-ink-dark-muted dark:text-ink-light-muted tabular-nums w-9">72%</span>
+      </div>
+    </div>
+  </footer>
+
+  <div id="scanner-modal" role="dialog" aria-modal="true" aria-labelledby="scanner-modal-title" class="hidden fixed inset-0 z-50 flex items-center justify-center p-gutter-md bg-obsidian/80">
+    <div class="w-full max-w-lg bg-ivory dark:bg-obsidian-low border border-ivory-rule dark:border-obsidian-rule p-gutter-lg flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between border-b border-ivory-rule dark:border-obsidian-rule pb-gutter-sm">
+        <div class="flex flex-col"><span class="font-mono text-label-telemetry uppercase text-ink-dark-muted dark:text-ink-light-muted">BIOMETRIC // LOCAL_SCAN</span><h3 id="scanner-modal-title" class="font-serif text-headline-md text-ink-dark dark:text-ink-light uppercase">MOOD <em class="italic font-normal">SCANNER</em></h3></div>
+        <button id="close-scanner-btn" type="button" aria-label="Close Mood Scanner" class="inline-flex items-center justify-center w-[44px] h-[44px] border border-ivory-rule dark:border-obsidian-rule"><span class="material-symbols-outlined text-[20px]">close</span></button>
+      </div>
+      <div class="relative w-full h-56 bg-ivory-low dark:bg-obsidian-inset border border-ivory-rule dark:border-obsidian-rule overflow-hidden flex items-center justify-center">
+        <video id="scanner-video" autoplay playsinline muted class="hidden w-full h-full object-cover -scale-x-100"></video>
+        <div id="scanner-fallback-view" class="flex flex-col items-center gap-gutter-sm text-center px-gutter-lg"><span class="font-mono text-label-telemetry uppercase text-sage-telemetry">CAMERA // READY</span><p class="font-sans text-body-md text-ink-dark-muted dark:text-ink-light-muted">Allow camera access for on-device expression analysis, or select your current mood below.</p></div>
+        <div class="pointer-events-none absolute inset-5 border border-dashed border-sage-telemetry/70" aria-hidden="true"></div>
+      </div>
+      <div class="flex flex-wrap gap-gutter-xs">
+        <button type="button" data-modal-mood="Anxious" class="modal-mood-btn min-h-[40px] px-gutter-md border border-ivory-rule dark:border-obsidian-rule font-mono text-label-code uppercase">ANXIOUS</button>
+        <button type="button" data-modal-mood="Sad" class="modal-mood-btn min-h-[40px] px-gutter-md border border-ivory-rule dark:border-obsidian-rule font-mono text-label-code uppercase">SAD</button>
+        <button type="button" data-modal-mood="Tired" class="modal-mood-btn min-h-[40px] px-gutter-md border border-ivory-rule dark:border-obsidian-rule font-mono text-label-code uppercase">TIRED</button>
+        <button type="button" data-modal-mood="Unfocused" class="modal-mood-btn min-h-[40px] px-gutter-md border border-ivory-rule dark:border-obsidian-rule font-mono text-label-code uppercase">UNFOCUSED</button>
+        <button type="button" data-modal-mood="Happy" class="modal-mood-btn min-h-[40px] px-gutter-md border border-ivory-rule dark:border-obsidian-rule font-mono text-label-code uppercase">HAPPY</button>
+      </div>
+      <div id="scanner-result" class="hidden border border-sage-telemetry bg-ivory-low dark:bg-obsidian-inset p-gutter-md flex flex-col gap-gutter-xs"><span id="scanner-result-mood" class="font-mono text-label-telemetry uppercase text-sage-telemetry"></span><span id="scanner-result-rec" class="font-serif text-title-md text-ink-dark dark:text-ink-light"></span></div>
+      <div class="flex items-center justify-end"><button id="capture-mood-btn" type="button" class="inline-flex items-center justify-center gap-gutter-sm min-h-[44px] px-gutter-lg py-gutter-sm bg-ink-dark dark:bg-ivory text-ivory dark:text-ink-dark font-mono text-label-telemetry uppercase"><span>CAPTURE &amp; MATCH</span><span aria-hidden="true">-&gt;</span></button></div>
+    </div>
+  </div>
+
+  <div id="status-toast" role="status" aria-live="polite" class="hidden fixed bottom-24 right-gutter-lg z-40 border border-sage-telemetry bg-obsidian text-ink-light px-gutter-lg py-gutter-sm font-mono text-label-code uppercase"></div>
+
+  <script src="../assets/js/tracks.js"></script>
+  <script src="../assets/js/player.js"></script>
+  
+  <script src="../assets/js/mood-scanner.js"></script>
+</body>
+</html>
